@@ -1,1 +1,1 @@
-Welcome to the DIM-wish-list-for-YeSongYun-for-Chinese wiki!
+# 命运2 DIM愿望单
